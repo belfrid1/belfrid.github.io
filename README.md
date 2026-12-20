@@ -1,2 +1,2 @@
 # belfrid.github.io
-My portofio
+My portfolio
